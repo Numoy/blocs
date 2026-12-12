@@ -318,8 +318,8 @@ export async function POST(request: Request) {
     }
 
     const inputBuffer = Buffer.from(await file.arrayBuffer());
-    const image = sharp(inputBuffer, { limitInputPixels: MAX_INPUT_PIXELS, failOnError: true });
-    let metadata: sharp.Metadata;
+    const image = sharp(inputBuffer, { limitInputPixels: MAX_INPUT_PIXELS, failOn: "error" });
+    let metadata: Awaited<ReturnType<typeof image.metadata>>;
     try {
         metadata = await image.metadata();
     } catch {
@@ -342,7 +342,7 @@ export async function POST(request: Request) {
     const tileSize = 512;
     const targetWidth = width * tileSize;
     const targetHeight = height * tileSize;
-    const normalized = await sharp(inputBuffer, { limitInputPixels: MAX_INPUT_PIXELS, failOnError: true })
+    const normalized = await sharp(inputBuffer, { limitInputPixels: MAX_INPUT_PIXELS, failOn: "error" })
         .rotate()
         .resize({
             width: targetWidth,

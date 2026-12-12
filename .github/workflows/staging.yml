@@ -177,7 +177,7 @@ jobs:
           require_non_empty "HETZNER_BUCKET_NAME" "${HETZNER_BUCKET_NAME:-}"
 
           if ! site_base_url="$(normalize_url "${RAW_SITE_BASE_URL:-}")"; then
-            echo "::error::SITE_BASE_URL is missing or invalid. Example: https://staging.10000-blocks.com"
+            echo "::error::SITE_BASE_URL is missing or invalid. Example: https://staging.10000-blocks.marvinmaerz.com"
             exit 1
           fi
           site_base_url="${site_base_url%/}"

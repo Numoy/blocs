@@ -32,8 +32,8 @@ vi.mock("@/components/common/ErrorBoundary", () => ({
 }));
 
 vi.mock("@/utils/siteUrl", () => ({
-    getSiteOrigin: () => "https://10000-blocks.com",
-    getSiteUrl: () => new URL("https://10000-blocks.com"),
+    getSiteOrigin: () => "https://10000-blocks.marvinmaerz.com",
+    getSiteUrl: () => new URL("https://10000-blocks.marvinmaerz.com"),
 }));
 
 describe("RootLayout", () => {

@@ -2,7 +2,7 @@
 
 Blocs is a 100x100 on-chain grid on Solana.
 Each cell is a tradable block that can hold color, text, image URL, and link metadata.
-Live app: [https://10000-blocks.com](https://10000-blocks.com)
+Live app: [https://10000-blocks.marvinmaerz.com](https://10000-blocks.marvinmaerz.com)
 This repository is the public reference for that live deployment.
 
 ## Why Blocs
@@ -95,7 +95,7 @@ npm run build
 Health endpoint check after deploy:
 
 ```bash
-curl -sS https://10000-blocks.com/api/health
+curl -sS https://10000-blocks.marvinmaerz.com/api/health
 ```
 
 ## Verify The Live App
@@ -103,7 +103,7 @@ curl -sS https://10000-blocks.com/api/health
 Use the build metadata exposed at:
 
 ```bash
-curl -fsS https://10000-blocks.com/api/health | jq .
+curl -fsS https://10000-blocks.marvinmaerz.com/api/health | jq .
 ```
 
 Then verify tag, commit, image digest, and signature/provenance using [`VERIFICATION.md`](./VERIFICATION.md).

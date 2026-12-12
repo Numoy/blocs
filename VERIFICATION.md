@@ -1,6 +1,6 @@
 # Verification Guide
 
-This repository is public so anyone can verify what is running at [https://10000-blocks.com](https://10000-blocks.com).
+This repository is public so anyone can verify what is running at [https://10000-blocks.marvinmaerz.com](https://10000-blocks.marvinmaerz.com).
 Use this guide to validate the deployed app against source, container artifacts, and release provenance.
 
 ## Prerequisites
@@ -13,7 +13,7 @@ Use this guide to validate the deployed app against source, container artifacts,
 ## Step 1: Read Build Metadata From Production
 
 ```bash
-curl -fsS https://10000-blocks.com/api/health | jq .
+curl -fsS https://10000-blocks.marvinmaerz.com/api/health | jq .
 ```
 
 Check `build`:

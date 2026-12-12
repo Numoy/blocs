@@ -498,7 +498,7 @@ export async function POST(request: Request) {
         // ------------------
 
         const buffer = Buffer.from(await file.arrayBuffer());
-        const imageTransformer = sharp(buffer, { limitInputPixels: MAX_INPUT_PIXELS, failOnError: true });
+        const imageTransformer = sharp(buffer, { limitInputPixels: MAX_INPUT_PIXELS, failOn: "error" });
 
         let detectedFormat: string | undefined;
         try {

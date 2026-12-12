@@ -361,8 +361,8 @@ jobs:
 
             echo "Running smoke checks..."
 
-            probe_with_retry "https://10000-blocks.com/" /tmp/blocs_home_probe.txt 200 "Homepage" 40 2
-            probe_with_retry "https://10000-blocks.com/api/health" /tmp/blocs_health_probe.json 200 "Health endpoint" 40 2
+            probe_with_retry "https://10000-blocks.marvinmaerz.com/" /tmp/blocs_home_probe.txt 200 "Homepage" 40 2
+            probe_with_retry "https://10000-blocks.marvinmaerz.com/api/health" /tmp/blocs_health_probe.json 200 "Health endpoint" 40 2
 
             if ! grep -q '"configured":true' /tmp/blocs_health_probe.json; then
               echo "Health smoke check indicates upload/runtime configuration is incomplete"
@@ -379,7 +379,7 @@ jobs:
                 -F blockId=1 \
                 -F timestamp=1 \
                 -F signature=test \
-                https://10000-blocks.com/api/upload || true)
+                https://10000-blocks.marvinmaerz.com/api/upload || true)
 
               if [ "$UPLOAD_STATUS" = "400" ]; then
                 echo "Upload endpoint ready (attempt $upload_attempt/20)."

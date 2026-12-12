@@ -1,4 +1,4 @@
-const DEFAULT_SITE_URL = "https://10000-blocks.com";
+const DEFAULT_SITE_URL = "https://10000-blocks.marvinmaerz.com";
 const LOCAL_FALLBACK_URL = "http://localhost:3000";
 
 export const getSiteUrl = (): URL => {

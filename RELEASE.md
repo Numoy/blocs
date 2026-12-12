@@ -11,7 +11,7 @@
 
 Required staging secrets/vars:
 
-- `SITE_BASE_URL` (for example `https://staging.10000-blocks.com`)
+- `SITE_BASE_URL` (for example `https://staging.10000-blocks.marvinmaerz.com`)
 - `NEXT_PUBLIC_SOLANA_RPC_URL` (devnet is fine in staging; defaults to `https://api.devnet.solana.com` if not set)
 - `SOLANA_RPC_URL` (optional override; falls back to `NEXT_PUBLIC_SOLANA_RPC_URL`)
 - `HETZNER_ACCESS_KEY_ID`
@@ -58,7 +58,7 @@ This tag push triggers the staging deployment workflow.
 3. Set `release_tag` to the signed tag you want to deploy (for example `v1.0.0`).
 4. Run the workflow.
 
-Note: production smoke checks in the current workflow target `https://10000-blocks.com`.
+Note: production smoke checks in the current workflow target `https://10000-blocks.marvinmaerz.com`.
 
 ### What the Release Workflow Produces
 
